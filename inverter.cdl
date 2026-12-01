@@ -1,0 +1,6 @@
+** sch_path: /foss/designs/inverter_gf180/inverter.sch
+.subckt inverter VDD A Q VSS
+*.PININFO A:I Q:O VDD:B VSS:B
+M1 Q A VDD VDD pfet_03v3 L=0.30u W=5.40u nf=1
+M2 Q A VSS VSS nfet_03v3 L=0.30u W=1.80u nf=1
+.ends
